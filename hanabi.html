@@ -599,14 +599,14 @@ shiftBtn.addEventListener("click", () => {
    * 現在：新しいカードを右端に補充
    * 下の hand.push(newCard()); が有効な処理です。
    */
-  hand.push(newCard());
+  /*hand.push(newCard());*/
 
   /*
    * 右端に補充したい場合：
    * 1. 上の hand.push(newCard()); のコメントを外す
    * 2. 下の hand.unshift(newCard()); をコメントアウトする
    */
-  /*  hand.unshift(newCard()); */
+    hand.unshift(newCard()); 
   /*
    * push = 右端に追加
    * unshift = 左端に追加
